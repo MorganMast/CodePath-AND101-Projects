@@ -1,5 +1,7 @@
 # CodePath AND101
 
+[![build](https://github.com/MorganMast/CodePath-AND101-Projects/actions/workflows/build.yml/badge.svg)](https://github.com/MorganMast/CodePath-AND101-Projects/actions/workflows/build.yml)
+
 Three Android apps from the CodePath AND101 course. Open one project folder at a time in Android Studio — each folder has its own Gradle build.
 
 Projects 1 and 2 use Gradle 7.4 / AGP 7.3.1; project 3 uses Gradle 8.2 / AGP 8.2. All three need **JDK 17** and will not configure on a newer JDK.
