@@ -1,6 +1,6 @@
 # AND101 Project 3 - AnimalApps
 
-Submitted by: Morgan Masr
+Submitted by: Morgan Mast
 
 Time spent: 3.5 hours spent in total
 
