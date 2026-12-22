@@ -40,11 +40,9 @@ https://imgur.com/a/YKZsQFj
 
 ## Video Demo
 
-Here's a video / GIF that demos all of the app's implemented features:
+Here's a GIF that demos all of the app's implemented features:
 
-https://imgur.com/a/NBCXLs5.gif
-
-GIF created with Android Studio
+<img src="demo/demo.gif" alt="Duolingo-style layout demo" width="280">
 
 ## License
 

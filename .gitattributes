@@ -1,2 +1,15 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# The Gradle wrapper must keep LF endings and stay executable
+gradlew text eol=lf
+*.bat text eol=crlf
+
+# Never munge binaries
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.ttf binary
+*.jar binary
